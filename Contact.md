@@ -1,6 +1,10 @@
 ## Contact information
 Dhisha, USA
-_2710 Titania Pl,_
-_Simi Valley, CA, 93063_
-_Ph: 601-832-3341_
+
+2710 Titania Pl,
+
+Simi Valley, CA, 93063
+
+Ph: 601-832-3341
+
 Email: info@dhisha-us.org
